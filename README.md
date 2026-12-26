@@ -1,0 +1,1 @@
+# g2-bridge-info
